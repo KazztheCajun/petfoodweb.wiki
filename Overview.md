@@ -5,7 +5,8 @@ For this project my App will only have two main views:
 - A Front page that provides user login/signup and some information about the App
 - A Main page that displays the household and pet information and provides the main user interface functions.  
 
-Front/Login/Signup page:
+## Front/Login/Signup page:  
+
 On this page the user will be able to read about why they should use this app, some history about what inspired this app, and Login to an existing household or create a new one.  New features, updates, and other important news will also be displayed when appropriate.  This page will only be seen by new users and users that don’t have an active login.  The basic layout of the front page will be like below:
 
 ![](https://imgur.com/pRT1Mntl.jpg)
