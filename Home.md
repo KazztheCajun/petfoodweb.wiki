@@ -2,3 +2,6 @@
 
 In the pursuit of good documentation, I decided to create a wiki for this app and, to start it off, I will start with documenting the development of the app.
 
+- [Outline](https://github.com/KazztheCajun/PetFoodWeb/wiki/Outline)
+
+- [Front End Specifications](https://github.com/KazztheCajun/PetFoodWeb/wiki/Front-End-Specifics)
