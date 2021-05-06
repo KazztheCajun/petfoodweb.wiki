@@ -1,4 +1,4 @@
-# Front End Specifications
+# Frontend Specifications
 
 Overview:
 
